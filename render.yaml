@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: course_work_7th_A
+    buildCommand: "./build.sh"
+    env: python
+    startCommand: "gunicorn course_work_7th_A.wsgi:application"
